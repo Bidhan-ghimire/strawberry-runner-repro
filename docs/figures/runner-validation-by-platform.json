@@ -1,0 +1,50 @@
+{
+  "seed": 42,
+  "confidence": 0.25,
+  "nms_iou": 0.7,
+  "image_size": 320,
+  "device": "0",
+  "checkpoints": {
+    "80% SAM": "seed42/budget20/training/sam-1/weights/best.pt",
+    "50% SAM": "seed42/budget50/training/sam-1/weights/best.pt",
+    "25% SAM": "add75/seed42/budget75/training/sam-1/weights/best.pt"
+  },
+  "examples": [
+    {
+      "platform": "GI",
+      "image": "cropped_20231220_R1B2_east_125_22-3-18_png_jpg.rf.4705824c5479e64d5158edc5e256a2c2.jpg",
+      "width": 1512,
+      "height": 1152,
+      "foreground_pixels": {
+        "ground_truth": 23544,
+        "80% SAM": 27472,
+        "50% SAM": 27756,
+        "25% SAM": 30006
+      }
+    },
+    {
+      "platform": "AI5",
+      "image": "DJI_20241216125330_0111_D_crop_36_jpg.rf.0b6cca12de7d81d5be2668fd679fff32.jpg",
+      "width": 450,
+      "height": 450,
+      "foreground_pixels": {
+        "ground_truth": 1442,
+        "80% SAM": 2300,
+        "50% SAM": 11595,
+        "25% SAM": 3740
+      }
+    },
+    {
+      "platform": "AI10",
+      "image": "20240220_R1B2_169_22-93-147_jpg.rf.b4d575fcf99912da6d9d2f408c08d50f.jpg",
+      "width": 214,
+      "height": 215,
+      "foreground_pixels": {
+        "ground_truth": 125,
+        "80% SAM": 995,
+        "50% SAM": 360,
+        "25% SAM": 414
+      }
+    }
+  ]
+}

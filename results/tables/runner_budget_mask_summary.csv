@@ -1,0 +1,5 @@
+sam_percent,human_percent,runs,mean_mask_precision,mean_mask_recall,mean_mask_F1,mean_mask_mAP50
+0,100,3,0.7174,0.6902,0.7031,0.7094
+25,75,3,0.6249,0.5956,0.6089,0.5951
+50,50,3,0.6630,0.5751,0.6151,0.5895
+80,20,3,0.6056,0.5237,0.5598,0.5034

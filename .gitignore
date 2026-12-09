@@ -3,6 +3,7 @@ data/
 
 # Training outputs 
 runs/
+/extension_nested/
 
 #pretrained_weights
 *.pt

@@ -1,0 +1,5 @@
+platform,training_crops,validation_crops,total_crops
+GI,368,92,460
+AI5,362,91,453
+AI10,356,89,445
+Total,1086,272,1358
